@@ -1,0 +1,23 @@
+Python exercise for beginners
+How to use a Python notebook
+
+A notebook is a page made of cells. Text cells explain things. Code cells (the grey boxes) hold Python code that you can run.
+
+Opening it: go to Google Colab, choose File → Upload notebook and select the .ipynb file. Nothing needs to be installed.
+
+Running a cell: click inside it and press Shift + Enter, or click the ▶ button on its left. The output appears just below the cell.
+
+Order matters: a cell can only use names created in cells that have already been run. Run the cells from top to bottom. If you skip one, you may see a NameError.
+
+Things to know
+
+You can edit any code cell and run it again. Experimenting is encouraged.
+If something behaves strangely, use Runtime → Restart and run all (Colab) or Kernel → Restart & Run All (Jupyter).
+Each exercise has an empty cell for your answer, followed by a check cell. Run the check cell after your answer: it prints a confirmation, or an error pointing to the problem.
+Exercises marked (optional) can be skipped.
+Colab saves your work to your Google Drive automatically. To submit, use File → Download → Download .ipynb.
+
+
+I'm also providing a YouTube video for python beginners, and w3schools python tutorial page.
+YouTube video link : https://youtu.be/K5KVEU3aaeQ?si=1rzJlGAq8RaxBIA7
+W3Schools : https://www.w3schools.com/python/default.asp
